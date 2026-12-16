@@ -3,7 +3,7 @@
 PhD candidate in Computer Science at the **University of Silesia in Katowice** (Institute of Computer Science), supervised by Prof. Piotr Porwik.
 I work on **concept drift detection in data streams**: methods that detect when the data feeding a machine-learning model changes, so that silent model degradation is caught early.
 
-- 🔬 **Research:** unsupervised (label-free) drift detection, feature-based and rank-based detectors, evaluation of drift detectors beyond accuracy
+- 🔬 **Research:** supervised(labels) and unsupervised (label-free) drift detection, feature-based and rank-based detectors, evaluation of drift detectors beyond accuracy
 - 🧮 **Background:** mathematics and statistics (BSc Mathematics; MSc Applied Mathematics; MSc Mathematical Modelling)
 - 🛠️ **Tools:** Python (NumPy, pandas, SciPy, scikit-learn, river), R, SQL, Git, LaTeX
 - 🌍 Based in Bratislava, Slovakia
